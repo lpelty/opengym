@@ -7,95 +7,336 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		AA2000000000000000000001 /* en in Resources */ = {isa = PBXBuildFile; fileRef = AA1000000000000000000001 /* en */; };
-		AA2000000000000000000010 /* it in Resources */ = {isa = PBXBuildFile; fileRef = AA1000000000000000000010 /* it */; };
+		0C644D0C9DEA0B819486C63B /* en.lproj in Resources */ = {isa = PBXBuildFile; fileRef = B653F63A0008608038C69353 /* en.lproj */; };
+		0C6CEA04A1638522B4E3BFF0 /* fr.lproj in Resources */ = {isa = PBXBuildFile; fileRef = E0F4C2155C20A0F7EFDB75B4 /* fr.lproj */; };
+		1262357CFB5781B85CB63745 /* de.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 437CF4A2D57A75EF4F4CAAD8 /* de.lproj */; };
+		1A05967B33C586739C61A176 /* vi.lproj in Resources */ = {isa = PBXBuildFile; fileRef = E70C0648467148D2A6A81CF5 /* vi.lproj */; };
+		1A1338979280E6CFA747DF2B /* hu.lproj in Resources */ = {isa = PBXBuildFile; fileRef = A8DA102A9D96AFEE046001BA /* hu.lproj */; };
+		1B87DBBD9859E2D9545D6604 /* WorkoutManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 61F71729B9221B19F3F284A2 /* WorkoutManager.swift */; };
+		1E639FB5C25357815D4EEB21 /* OpenGymWatch.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = F1A7A27AA060CC3412F9D893 /* OpenGymWatch.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		1F320402C738CD98EEBF5C58 /* bn.lproj in Resources */ = {isa = PBXBuildFile; fileRef = DFA34709E309E4145F82EDCB /* bn.lproj */; };
+		206F48BD5FE23150582AE2DA /* SnapshotOrder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D0584AB69A3DAC1646CE591 /* SnapshotOrder.swift */; };
+		22E4B6279978EF0931A87DD8 /* SideScreens.swift in Sources */ = {isa = PBXBuildFile; fileRef = D422355C4DA7A9C68F454276 /* SideScreens.swift */; };
+		23596DA14B65042A96F1609F /* Motion.swift in Sources */ = {isa = PBXBuildFile; fileRef = 93E40D696460023A235C75C6 /* Motion.swift */; };
+		2427ADAE596CBA8486405508 /* pl.lproj in Resources */ = {isa = PBXBuildFile; fileRef = A22AEC4F228AA804470F0973 /* pl.lproj */; };
+		24DDD10FB5CC87EA46CF43CC /* ko.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 2BBC2940FB7682A2A26F226A /* ko.lproj */; };
+		256BE35FD2A165EEED4ABFF4 /* OpenGymWidgets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 44731F081AC7955A770CDFC8 /* OpenGymWidgets.swift */; };
+		2F128157F127E7345468990C /* SensorPlan.swift in Sources */ = {isa = PBXBuildFile; fileRef = 68A0AACCC9F64FED280D427C /* SensorPlan.swift */; };
 		2FAD9763203C412B000D30F8 /* config.xml in Resources */ = {isa = PBXBuildFile; fileRef = 2FAD9762203C412B000D30F8 /* config.xml */; };
+		3210881448EF18889D4D04B9 /* de.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 65D1CB870A441E840A8CE58E /* de.lproj */; };
+		35B2D74DA4F1CC6BAD4649B2 /* hi.lproj in Resources */ = {isa = PBXBuildFile; fileRef = B03900BB6FEFDAFEBAA39250 /* hi.lproj */; };
+		3694FECC8FE540FA8A6C9A7E /* es.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 3972706AC4880EC661E1F8EF /* es.lproj */; };
+		39F5034E4A6236BA0FF09763 /* th.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 8DBD697F859F21A481BDF8EF /* th.lproj */; };
+		3A846EACA62DA1162B726EF1 /* OpenGymWidgets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E3EEE916C73B7ACD6A487E7 /* OpenGymWidgets.swift */; };
+		3C871BE4B299C7DA076BF67F /* pt-PT.lproj in Resources */ = {isa = PBXBuildFile; fileRef = C8378ABA8F65CE0D851715C3 /* pt-PT.lproj */; };
+		3D987595B5A92A787A0B5A05 /* zh-Hant.lproj in Resources */ = {isa = PBXBuildFile; fileRef = C9A707C27792D9603D8E8BB2 /* zh-Hant.lproj */; };
+		3E17729B4F19901A3FDF09D8 /* pt-PT.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 45570ECD9F6A909129E3FC2F /* pt-PT.lproj */; };
+		460A8D9571CEC4CBDA69619D /* tr.lproj in Resources */ = {isa = PBXBuildFile; fileRef = FEB1E5037C12B4113575DC92 /* tr.lproj */; };
+		47773033EC0D1CDD6D93E1B5 /* pl.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 18806F86892CE1FF04687DA7 /* pl.lproj */; };
+		4791199B7A37C4A0F7381A8B /* es.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 26363E3C0C975BE054C81562 /* es.lproj */; };
+		482024F39C6808360F05D95A /* th.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 00C13E8BDD6D28F3EE31FE39 /* th.lproj */; };
+		4B6BB2576A4048635C7E3304 /* hi.lproj in Resources */ = {isa = PBXBuildFile; fileRef = B849C81B5BAA7F6F781DA1A0 /* hi.lproj */; };
+		4F5CD5695012EB7A51254C3D /* WidgetState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 788E090B372E2C2B972001C2 /* WidgetState.swift */; };
 		50379B232058CBB4000EE86E /* capacitor.config.json in Resources */ = {isa = PBXBuildFile; fileRef = 50379B222058CBB4000EE86E /* capacitor.config.json */; };
 		504EC3081FED79650016851F /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 504EC3071FED79650016851F /* AppDelegate.swift */; };
-		AA0000000000000000000002 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000001 /* SceneDelegate.swift */; };
 		504EC30D1FED79650016851F /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 504EC30B1FED79650016851F /* Main.storyboard */; };
 		504EC30F1FED79650016851F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 504EC30E1FED79650016851F /* Assets.xcassets */; };
 		504EC3121FED79650016851F /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 504EC3101FED79650016851F /* LaunchScreen.storyboard */; };
 		50B271D11FEDC1A000F3C39B /* public in Resources */ = {isa = PBXBuildFile; fileRef = 50B271D01FEDC1A000F3C39B /* public */; };
+		51AAAB626C6FE962544044B4 /* sv.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 879437F0B79465DBA95D7796 /* sv.lproj */; };
+		53CB30F073B49326EC9902FF /* cs.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 07866FC1DD1D7305D79AC3D5 /* cs.lproj */; };
+		548D2718ABAFF90B1240735A /* es.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 012A94BC375085A9B9DB7B18 /* es.lproj */; };
+		550C166019B9E5218E1E5790 /* uk.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 492AB0E69CE06637A6E609BC /* uk.lproj */; };
+		59D02DF2195EBA3634A75BE4 /* cs.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 4158470E4689563CB31C4884 /* cs.lproj */; };
+		5ADD52BE219579995C952EC6 /* zh-Hans.lproj in Resources */ = {isa = PBXBuildFile; fileRef = E0472CC20B8364635CE16F80 /* zh-Hans.lproj */; };
+		5B5039029C783DD3E1049A59 /* id.lproj in Resources */ = {isa = PBXBuildFile; fileRef = A9A72A46970C4314497D7C23 /* id.lproj */; };
+		5CC2DC0DDE9651EBC57377DF /* ru.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 95B3EA6C1807C961E9A10BDD /* ru.lproj */; };
+		5ED967B5774784967532F241 /* pt-PT.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 7AA7DA756F8FE54167CD3529 /* pt-PT.lproj */; };
+		6067A2F2F913B0E7E816634B /* SetNav.swift in Sources */ = {isa = PBXBuildFile; fileRef = C450B5B948295FE6085B4DEA /* SetNav.swift */; };
+		678B64D502EF71DE2A1F5710 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 116271C4E00D68527190CCA6 /* Theme.swift */; };
+		68790E65FF4355353F3658CE /* zh-Hans.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 14C315901AD269679A77240F /* zh-Hans.lproj */; };
+		698ECA52868D3EEADDAD521B /* hu.lproj in Resources */ = {isa = PBXBuildFile; fileRef = C73424E71AE2D82B04B2DF88 /* hu.lproj */; };
+		6E7EC4AEE98129944F977747 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 5717EF41BE939AC65EB93D30 /* Foundation.framework */; };
+		6F19968D6E8E52D62CB899E2 /* da.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 57344C41529CBDC16FDD4DBC /* da.lproj */; };
+		6FE437C44D20A4B6E1FD2EA4 /* ru.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 45777D084CDDD91B989740A9 /* ru.lproj */; };
+		74356EECABFA58E33EB8528E /* ClipCodec.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7AC8E4147B6AA1FAB24FAA90 /* ClipCodec.swift */; };
+		7A4F08092869BEB6816A942C /* it.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 9801E3F11B11824CF54651CE /* it.lproj */; };
+		7A97BD88AB16E5C293CD5562 /* fa.lproj in Resources */ = {isa = PBXBuildFile; fileRef = A41C522CF65B8347CAC17374 /* fa.lproj */; };
+		7BC45DACDA8C3C750B833AA4 /* ar.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 86CBA332CCF8FC5FEEBA69BA /* ar.lproj */; };
+		7D7D5BB98B4264897494162E /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E1C6023702534C46745D816C /* WidgetKit.framework */; };
+		7E1F85A4068C09E697444A88 /* da.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 70717B09BBC5E929082A9C02 /* da.lproj */; };
+		82BAB035DEE297336140EDBC /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 9AB71EE043CD6BBE0231137F /* Foundation.framework */; };
+		84B6686D48430CFBA4BFEEF6 /* Outbox.swift in Sources */ = {isa = PBXBuildFile; fileRef = C014B21ACE430F3F842CB387 /* Outbox.swift */; };
+		86DEDEE7240C1C7DB59DCAF3 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 9AB71EE043CD6BBE0231137F /* Foundation.framework */; };
+		8B12F05AC1F0B41D696FA07C /* SessionStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D1B1879489B15BCCB309019 /* SessionStore.swift */; };
+		8D47E88DDBB8C7CF41932CF5 /* id.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 2B0FE6B331BAC56DA27A2934 /* id.lproj */; };
+		8E22338EF5512F7317BF2B36 /* hu.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 61B0F8BA18F7ABA1800410EE /* hu.lproj */; };
+		8EF406F4E6D6F70234FDE0F5 /* RestHold.swift in Sources */ = {isa = PBXBuildFile; fileRef = 980D0256C9CF4CF5187B6926 /* RestHold.swift */; };
+		967423D566FBB390BDCA5329 /* WidgetState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 788E090B372E2C2B972001C2 /* WidgetState.swift */; };
+		96C90AC62990E098852CF9A4 /* ru.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 095AC4022C9C1FDD1CAB6DF1 /* ru.lproj */; };
 		A084ECDBA7D38E1E42DFC39D /* Pods_App.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = AF277DCFFFF123FFC6DF26C7 /* Pods_App.framework */; };
+		A13E04A2E96B2989B15DA2A6 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = EA65F1A6D6C326953817CE3B /* Assets.xcassets */; };
+		A164350A458488DED1850DA9 /* fr.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 68C20CDD0F33D47C000D83FC /* fr.lproj */; };
+		A29F80291861758318C7A4E3 /* pt-BR.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 2DFDB19F020A2E8E493122FB /* pt-BR.lproj */; };
+		A4ED5D5563C0F6EB7E7EB92D /* fa.lproj in Resources */ = {isa = PBXBuildFile; fileRef = EB80D8FE7C966B18D65A055B /* fa.lproj */; };
+		A667EB48DCE6DBF3A5C689A8 /* tr.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 2FCD968BC4E5B8C4552D10E8 /* tr.lproj */; };
+		AA0000000000000000000002 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000001 /* SceneDelegate.swift */; };
 		AA0100000000000000000002 /* PrintPlugin.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0100000000000000000001 /* PrintPlugin.swift */; };
 		AA01000000000000000005A2 /* SaveImagePlugin.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA01000000000000000005A1 /* SaveImagePlugin.swift */; };
-		AA0900000000000000000002 /* AppIconPlugin.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0900000000000000000001 /* AppIconPlugin.swift */; };
-		AA0A00000000000000000002 /* NfcTagsPlugin.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0A00000000000000000001 /* NfcTagsPlugin.swift */; };
-		AA0818000000000000000002 /* PhoneWorkoutPlugin.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0818000000000000000001 /* PhoneWorkoutPlugin.swift */; };
 		AA0200000000000000000002 /* MainViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0200000000000000000001 /* MainViewController.swift */; };
 		AA0200000000000000000004 /* RestAlertPlugin.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0200000000000000000003 /* RestAlertPlugin.swift */; };
 		AA0200000000000000000006 /* RestTone.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0200000000000000000005 /* RestTone.swift */; };
 		AA0200000000000000000008 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = AA0200000000000000000007 /* PrivacyInfo.xcprivacy */; };
 		AA0300000000000000000002 /* DeviceAuthPlugin.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0300000000000000000001 /* DeviceAuthPlugin.swift */; };
-		AA4600000000000000000002 /* OidcBrowserPlugin.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA4600000000000000000001 /* OidcBrowserPlugin.swift */; };
-		AA0400000000000000000002 /* AnimationPacksPlugin.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0400000000000000000001 /* AnimationPacksPlugin.swift */; };
 		AA0300000000000000000004 /* NudgeCheckPlugin.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0300000000000000000003 /* NudgeCheckPlugin.swift */; };
+		AA0400000000000000000002 /* AnimationPacksPlugin.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0400000000000000000001 /* AnimationPacksPlugin.swift */; };
 		AA0500000000000000000002 /* AppleHealthPlugin.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0500000000000000000001 /* AppleHealthPlugin.swift */; };
 		AA0500000000000000000004 /* WidgetBridgePlugin.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0500000000000000000003 /* WidgetBridgePlugin.swift */; };
 		AA0500000000000000000006 /* LiveActivityPlugin.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0500000000000000000005 /* LiveActivityPlugin.swift */; };
 		AA0500000000000000000008 /* WorkoutActivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0500000000000000000007 /* WorkoutActivity.swift */; };
 		AA0500000000000000000010 /* WidgetViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0500000000000000000009 /* WidgetViews.swift */; };
 		AA0500000000000000000012 /* WidgetPreview.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0500000000000000000011 /* WidgetPreview.swift */; };
-		AA0700000000000000000002 /* WatchBridgePlugin.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0700000000000000000001 /* WatchBridgePlugin.swift */; };
-		AA1460000000000000000002 /* GarminLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA1460000000000000000001 /* GarminLink.swift */; };
 		AA0600000000000000000002 /* ClipCodec.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0600000000000000000001 /* ClipCodec.swift */; };
 		AA0600000000000000000004 /* HealthReadCore.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0600000000000000000003 /* HealthReadCore.swift */; };
 		AA0600000000000000000006 /* HealthWriteCore.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0600000000000000000005 /* HealthWriteCore.swift */; };
+		AA0700000000000000000002 /* WatchBridgePlugin.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0700000000000000000001 /* WatchBridgePlugin.swift */; };
 		AA0800000000000000000002 /* GymReminderPlugin.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0800000000000000000001 /* GymReminderPlugin.swift */; };
 		AA0800000000000000000004 /* GymReminderRules.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0800000000000000000003 /* GymReminderRules.swift */; };
-		AA1461000000000000000002 /* CueAudioLedger.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA1461000000000000000001 /* CueAudioLedger.swift */; };
+		AA0818000000000000000002 /* PhoneWorkoutPlugin.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0818000000000000000001 /* PhoneWorkoutPlugin.swift */; };
+		AA0900000000000000000002 /* AppIconPlugin.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0900000000000000000001 /* AppIconPlugin.swift */; };
+		AA0A00000000000000000002 /* NfcTagsPlugin.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0A00000000000000000001 /* NfcTagsPlugin.swift */; };
 		AA1440000000000000000002 /* GymMapPickerPlugin.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA1440000000000000000001 /* GymMapPickerPlugin.swift */; };
 		AA1450000000000000000002 /* VoiceIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA1450000000000000000001 /* VoiceIntents.swift */; };
 		AA1450000000000000000004 /* AppShortcuts.strings in Resources */ = {isa = PBXBuildFile; fileRef = AA1450000000000000000003 /* AppShortcuts.strings */; };
 		AA1450000000000000000006 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = AA1450000000000000000005 /* Localizable.strings */; };
+		AA1460000000000000000002 /* GarminLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA1460000000000000000001 /* GarminLink.swift */; };
+		AA1461000000000000000002 /* CueAudioLedger.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA1461000000000000000001 /* CueAudioLedger.swift */; };
+		AA2000000000000000000001 /* en in Resources */ = {isa = PBXBuildFile; fileRef = AA1000000000000000000001 /* en */; };
+		AA2000000000000000000010 /* it in Resources */ = {isa = PBXBuildFile; fileRef = AA1000000000000000000010 /* it */; };
+		AA3C5C9F5648118262D593B3 /* WidgetViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0500000000000000000009 /* WidgetViews.swift */; };
+		AA4600000000000000000002 /* OidcBrowserPlugin.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA4600000000000000000001 /* OidcBrowserPlugin.swift */; };
+		ABE0181A144B1A035D2C3677 /* ar.lproj in Resources */ = {isa = PBXBuildFile; fileRef = CF7D68D0A77BCA6F52CC40DC /* ar.lproj */; };
+		B1F30FF7CCFDF2EF53161AC3 /* WorkoutActivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0500000000000000000007 /* WorkoutActivity.swift */; };
+		B207D9AF9609F03CFA42C76A /* it.lproj in Resources */ = {isa = PBXBuildFile; fileRef = CC42F9E33BB71CE6ADAA1B76 /* it.lproj */; };
+		B264102B47BA4EE2E642B6FE /* HealthReadCore.swift in Sources */ = {isa = PBXBuildFile; fileRef = C887EC795EBD3779008A39BE /* HealthReadCore.swift */; };
+		B8796578E66BFF9BC6B599D5 /* LiveActivityWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8262D2E5BC0359077A00B7A5 /* LiveActivityWidget.swift */; };
+		BDE0F1A64B39240FF1F02BEC /* SetPage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9315E68476C5AFC73BA54321 /* SetPage.swift */; };
+		C066420CF13CD2C36DDFB0A2 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3C47C131B2EAFF81732F67F /* HomeView.swift */; };
+		C0A3702F51A4A73E756C1E71 /* tr.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 58BD5ECC3441EF8C608605A7 /* tr.lproj */; };
+		C5AA86DA0A9A2791C5C0330A /* sv.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 9734578F3CBC0CD840F6B588 /* sv.lproj */; };
+		C63968718296139F8BCC2C87 /* bn.lproj in Resources */ = {isa = PBXBuildFile; fileRef = C1DB2F8194CF1608E5444A24 /* bn.lproj */; };
+		C752B9DB10F59E65FA00ED00 /* bn.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 631D7306EEE8C63869E525C6 /* bn.lproj */; };
+		C8B7C5F428921A7B7E792969 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = EE7DE8880175DDB2F8A6C84D /* SwiftUI.framework */; };
+		CE5D55B1EEA25A8E834A6A39 /* SessionCore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 08610F4DB628ACC6B9FE444E /* SessionCore.swift */; };
+		D25D0AE7638D553E3B4D7F13 /* it.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 54AC2EB512C2F520A9AF68EE /* it.lproj */; };
+		D3601B26E7FB1A2189C03C99 /* uk.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 480EC2C9FA01685B80F06038 /* uk.lproj */; };
+		D67BADB67548EE7ADCBF913E /* lt.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 8D6E249EEB7EC843722B40FA /* lt.lproj */; };
+		D722E976616B779BCEA2A516 /* lt.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 5812596CE83181A73D68EEB9 /* lt.lproj */; };
+		D79221692C370E01D7A7421A /* RestMath.swift in Sources */ = {isa = PBXBuildFile; fileRef = 117CC53CE7E5A283FC602FFC /* RestMath.swift */; };
+		D79BEF6E3373193EF9A607C4 /* SessionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C9EBC719356D05C7DD586426 /* SessionView.swift */; };
+		D8CC36A458CB48C513F6C230 /* ar.lproj in Resources */ = {isa = PBXBuildFile; fileRef = E56BD48AFD7EE17A81D4F8EF /* ar.lproj */; };
+		DA3BE47351FEFCCEA9C0122C /* pt-BR.lproj in Resources */ = {isa = PBXBuildFile; fileRef = E320F57197A4FE3F4114D9E9 /* pt-BR.lproj */; };
+		DB290CAB48B5DCE02F2280DA /* ko.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 2A45A25FCD454E1E0896BE8E /* ko.lproj */; };
+		DB50EAAD478E46A900CB4F65 /* th.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 72B84186815B03E5BEA933DE /* th.lproj */; };
+		DC74F5F382DBC001304E002C /* zh-Hant.lproj in Resources */ = {isa = PBXBuildFile; fileRef = F967DC21227F5513C3122870 /* zh-Hant.lproj */; };
+		DD8B0C4CAF63C537A3D9212D /* HealthWriteCore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 94EDD062769394C046D0C39B /* HealthWriteCore.swift */; };
+		DE6B436236473D43138A4869 /* vi.lproj in Resources */ = {isa = PBXBuildFile; fileRef = DF370F0934E50F31D7E62CD6 /* vi.lproj */; };
+		E1F522F72EA4E6F2D5CBC91F /* Metrics.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD37CDD83CB16D055C426002 /* Metrics.swift */; };
+		E307A61377EB966060029066 /* de.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 3F330459710A4B19F46EE002 /* de.lproj */; };
+		E371A6094583CCAEA2ECA82B /* en.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 45CF661A752BD6CA96B40D49 /* en.lproj */; };
+		E402F8609771EA6880A71DC9 /* OpenGymWidgets.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 781539D18BD96572FC17CB6F /* OpenGymWidgets.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		E91ABBB157FBA71E31618AD1 /* pl.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 648E74D49CE7E8E3D35857D4 /* pl.lproj */; };
+		ECBC5EF7DE4FE233052445EC /* uk.lproj in Resources */ = {isa = PBXBuildFile; fileRef = A2CC9F948752AADF3F756366 /* uk.lproj */; };
+		ED77B56F0CE1D1AE73C8795E /* zh-Hant.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 085071E21DF131160E052FB1 /* zh-Hant.lproj */; };
+		F23382B4A2E655849F5D4B7F /* ko.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 6DEEE5794141232EA3E83B58 /* ko.lproj */; };
+		F2C62CC8C7D21BFD180543E3 /* pt-BR.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 63894357D98CEDB3AAB9E696 /* pt-BR.lproj */; };
+		F50025F890F7FE70E12F0934 /* Model.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29B471805D06BEAF20DD0274 /* Model.swift */; };
+		F55104B31C147A9B75C3D76B /* Plan.swift in Sources */ = {isa = PBXBuildFile; fileRef = DFE01FA5324812EAFDB8ECF3 /* Plan.swift */; };
+		F92D2B2F55006D5A6DA441CA /* Overview.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE6C7F864A08DF8E363C8961 /* Overview.swift */; };
+		FA7CFBA25019CEB21148835A /* fr.lproj in Resources */ = {isa = PBXBuildFile; fileRef = A212F3C7D195F767F9B94FA1 /* fr.lproj */; };
+		FCEBA1D525B7E72428A84B4F /* OpenGymWatchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 145B8309FA56C8F1303797E1 /* OpenGymWatchApp.swift */; };
+		FD421FCC779F935092BF1363 /* zh-Hans.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 821F8BEC396CF3D53BD5AE30 /* zh-Hans.lproj */; };
+		FEAAAEAECDE63871B362147A /* OpenGymWatchWidgets.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = DCBA21FDEFE56865F36EBEBD /* OpenGymWatchWidgets.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		FEE7607F01884C0F0186D547 /* hi.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 58EB8A3E7946E2BE46EC6BFC /* hi.lproj */; };
 /* End PBXBuildFile section */
 
+/* Begin PBXContainerItemProxy section */
+		08086DF9C2D428B1F454E39B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 504EC2FC1FED79650016851F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7F963F4FC2FAD13352F76FB4;
+			remoteInfo = OpenGymWatchWidgets;
+		};
+		86CADB549FF9135BA8C67514 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 504EC2FC1FED79650016851F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E6796038D5812A9F91286BF1;
+			remoteInfo = OpenGymWidgets;
+		};
+		9A99DC34438E9B425861DF38 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 504EC2FC1FED79650016851F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 0E0E70DC065A4C2F7C24DCD4;
+			remoteInfo = OpenGymWatch;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		7EF40D40932687F8F7FF27E1 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				E402F8609771EA6880A71DC9 /* OpenGymWidgets.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		843046723FC7F020572CF39B /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				FEAAAEAECDE63871B362147A /* OpenGymWatchWidgets.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C60C48A76C9AD879E97B79BC /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				1E639FB5C25357815D4EEB21 /* OpenGymWatch.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
-		AA1000000000000000000001 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "en"; path = "en.lproj/InfoPlist.strings"; sourceTree = "<group>"; };
-		AA1000000000000000000010 /* it */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "it"; path = "it.lproj/InfoPlist.strings"; sourceTree = "<group>"; };
+		00C13E8BDD6D28F3EE31FE39 /* th.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = th.lproj; sourceTree = "<group>"; };
+		012A94BC375085A9B9DB7B18 /* es.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = es.lproj; sourceTree = "<group>"; };
+		07866FC1DD1D7305D79AC3D5 /* cs.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = cs.lproj; sourceTree = "<group>"; };
+		085071E21DF131160E052FB1 /* zh-Hant.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = "zh-Hant.lproj"; sourceTree = "<group>"; };
+		08610F4DB628ACC6B9FE444E /* SessionCore.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SessionCore.swift; sourceTree = "<group>"; };
+		095AC4022C9C1FDD1CAB6DF1 /* ru.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = ru.lproj; sourceTree = "<group>"; };
+		116271C4E00D68527190CCA6 /* Theme.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		117CC53CE7E5A283FC602FFC /* RestMath.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = RestMath.swift; sourceTree = "<group>"; };
+		1318EF25A82086651DB86A2A /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		145B8309FA56C8F1303797E1 /* OpenGymWatchApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = OpenGymWatchApp.swift; sourceTree = "<group>"; };
+		14C315901AD269679A77240F /* zh-Hans.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = "zh-Hans.lproj"; sourceTree = "<group>"; };
+		15B9180E512FC6E778101AB4 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		16E50FB8D910DE55763176B1 /* OpenGymWidgets.entitlements */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.entitlements; path = OpenGymWidgets.entitlements; sourceTree = "<group>"; };
+		18806F86892CE1FF04687DA7 /* pl.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = pl.lproj; sourceTree = "<group>"; };
+		188D67E1AC9A6AB9EA35D825 /* OpenGymWatch.entitlements */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.entitlements; path = OpenGymWatch.entitlements; sourceTree = "<group>"; };
+		1FB924A44246DCF4217BC1A0 /* OpenGymWatchWidgets.entitlements */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.entitlements; path = OpenGymWatchWidgets.entitlements; sourceTree = "<group>"; };
+		26363E3C0C975BE054C81562 /* es.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = es.lproj; sourceTree = "<group>"; };
+		29B471805D06BEAF20DD0274 /* Model.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Model.swift; sourceTree = "<group>"; };
+		2A45A25FCD454E1E0896BE8E /* ko.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = ko.lproj; sourceTree = "<group>"; };
+		2B0FE6B331BAC56DA27A2934 /* id.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = id.lproj; sourceTree = "<group>"; };
+		2BBC2940FB7682A2A26F226A /* ko.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = ko.lproj; sourceTree = "<group>"; };
+		2DFDB19F020A2E8E493122FB /* pt-BR.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = "pt-BR.lproj"; sourceTree = "<group>"; };
 		2FAD9762203C412B000D30F8 /* config.xml */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = config.xml; sourceTree = "<group>"; };
+		2FCD968BC4E5B8C4552D10E8 /* tr.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = tr.lproj; sourceTree = "<group>"; };
+		3972706AC4880EC661E1F8EF /* es.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = es.lproj; sourceTree = "<group>"; };
+		3F330459710A4B19F46EE002 /* de.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = de.lproj; sourceTree = "<group>"; };
+		4158470E4689563CB31C4884 /* cs.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = cs.lproj; sourceTree = "<group>"; };
+		437CF4A2D57A75EF4F4CAAD8 /* de.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = de.lproj; sourceTree = "<group>"; };
+		44731F081AC7955A770CDFC8 /* OpenGymWidgets.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = OpenGymWidgets.swift; sourceTree = "<group>"; };
+		45570ECD9F6A909129E3FC2F /* pt-PT.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = "pt-PT.lproj"; sourceTree = "<group>"; };
+		45777D084CDDD91B989740A9 /* ru.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = ru.lproj; sourceTree = "<group>"; };
+		45CF661A752BD6CA96B40D49 /* en.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = en.lproj; sourceTree = "<group>"; };
+		480EC2C9FA01685B80F06038 /* uk.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = uk.lproj; sourceTree = "<group>"; };
+		492AB0E69CE06637A6E609BC /* uk.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = uk.lproj; sourceTree = "<group>"; };
 		50379B222058CBB4000EE86E /* capacitor.config.json */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.json; path = capacitor.config.json; sourceTree = "<group>"; };
 		504EC3041FED79650016851F /* App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = App.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		504EC3071FED79650016851F /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
-		AA0000000000000000000001 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
-		AA0900000000000000000001 /* AppIconPlugin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppIconPlugin.swift; sourceTree = "<group>"; };
-		AA0A00000000000000000001 /* NfcTagsPlugin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NfcTagsPlugin.swift; sourceTree = "<group>"; };
-		AA0818000000000000000001 /* PhoneWorkoutPlugin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneWorkoutPlugin.swift; sourceTree = "<group>"; };
-		AA0100000000000000000001 /* PrintPlugin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrintPlugin.swift; sourceTree = "<group>"; };
-		AA01000000000000000005A1 /* SaveImagePlugin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SaveImagePlugin.swift; sourceTree = "<group>"; };
 		504EC30C1FED79650016851F /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
 		504EC30E1FED79650016851F /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		504EC3111FED79650016851F /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		504EC3131FED79650016851F /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		50B271D01FEDC1A000F3C39B /* public */ = {isa = PBXFileReference; lastKnownFileType = folder; path = public; sourceTree = "<group>"; };
-		AF277DCFFFF123FFC6DF26C7 /* Pods_App.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_App.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		AF51FD2D460BCFE21FA515B2 /* Pods-App.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-App.release.xcconfig"; path = "Pods/Target Support Files/Pods-App/Pods-App.release.xcconfig"; sourceTree = "<group>"; };
-		FC68EB0AF532CFC21C3344DD /* Pods-App.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-App.debug.xcconfig"; path = "Pods/Target Support Files/Pods-App/Pods-App.debug.xcconfig"; sourceTree = "<group>"; };
+		54AC2EB512C2F520A9AF68EE /* it.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = it.lproj; sourceTree = "<group>"; };
+		5717EF41BE939AC65EB93D30 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		57344C41529CBDC16FDD4DBC /* da.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = da.lproj; sourceTree = "<group>"; };
+		5812596CE83181A73D68EEB9 /* lt.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = lt.lproj; sourceTree = "<group>"; };
+		58BD5ECC3441EF8C608605A7 /* tr.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = tr.lproj; sourceTree = "<group>"; };
+		58EB8A3E7946E2BE46EC6BFC /* hi.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = hi.lproj; sourceTree = "<group>"; };
+		5D1B1879489B15BCCB309019 /* SessionStore.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SessionStore.swift; sourceTree = "<group>"; };
+		61B0F8BA18F7ABA1800410EE /* hu.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = hu.lproj; sourceTree = "<group>"; };
+		61F71729B9221B19F3F284A2 /* WorkoutManager.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WorkoutManager.swift; sourceTree = "<group>"; };
+		631D7306EEE8C63869E525C6 /* bn.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = bn.lproj; sourceTree = "<group>"; };
+		63894357D98CEDB3AAB9E696 /* pt-BR.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = "pt-BR.lproj"; sourceTree = "<group>"; };
+		648E74D49CE7E8E3D35857D4 /* pl.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = pl.lproj; sourceTree = "<group>"; };
+		65D1CB870A441E840A8CE58E /* de.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = de.lproj; sourceTree = "<group>"; };
+		68A0AACCC9F64FED280D427C /* SensorPlan.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SensorPlan.swift; sourceTree = "<group>"; };
+		68C20CDD0F33D47C000D83FC /* fr.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = fr.lproj; sourceTree = "<group>"; };
+		6DEEE5794141232EA3E83B58 /* ko.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = ko.lproj; sourceTree = "<group>"; };
+		70717B09BBC5E929082A9C02 /* da.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = da.lproj; sourceTree = "<group>"; };
+		72B84186815B03E5BEA933DE /* th.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = th.lproj; sourceTree = "<group>"; };
+		781539D18BD96572FC17CB6F /* OpenGymWidgets.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = OpenGymWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		788E090B372E2C2B972001C2 /* WidgetState.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WidgetState.swift; sourceTree = "<group>"; };
+		791B9E3ADFE06D75F0590C93 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		7AA7DA756F8FE54167CD3529 /* pt-PT.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = "pt-PT.lproj"; sourceTree = "<group>"; };
+		7AC8E4147B6AA1FAB24FAA90 /* ClipCodec.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ClipCodec.swift; sourceTree = "<group>"; };
+		7D0584AB69A3DAC1646CE591 /* SnapshotOrder.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SnapshotOrder.swift; sourceTree = "<group>"; };
+		821F8BEC396CF3D53BD5AE30 /* zh-Hans.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = "zh-Hans.lproj"; sourceTree = "<group>"; };
+		8262D2E5BC0359077A00B7A5 /* LiveActivityWidget.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LiveActivityWidget.swift; sourceTree = "<group>"; };
+		86CBA332CCF8FC5FEEBA69BA /* ar.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = ar.lproj; sourceTree = "<group>"; };
+		879437F0B79465DBA95D7796 /* sv.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = sv.lproj; sourceTree = "<group>"; };
+		8D6E249EEB7EC843722B40FA /* lt.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = lt.lproj; sourceTree = "<group>"; };
+		8DBD697F859F21A481BDF8EF /* th.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = th.lproj; sourceTree = "<group>"; };
+		9315E68476C5AFC73BA54321 /* SetPage.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SetPage.swift; sourceTree = "<group>"; };
+		93E40D696460023A235C75C6 /* Motion.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Motion.swift; sourceTree = "<group>"; };
+		94EDD062769394C046D0C39B /* HealthWriteCore.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = HealthWriteCore.swift; sourceTree = "<group>"; };
+		95B3EA6C1807C961E9A10BDD /* ru.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = ru.lproj; sourceTree = "<group>"; };
+		9734578F3CBC0CD840F6B588 /* sv.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = sv.lproj; sourceTree = "<group>"; };
+		9801E3F11B11824CF54651CE /* it.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = it.lproj; sourceTree = "<group>"; };
+		980D0256C9CF4CF5187B6926 /* RestHold.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = RestHold.swift; sourceTree = "<group>"; };
+		9AB71EE043CD6BBE0231137F /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/WatchOS.platform/Developer/SDKs/WatchOS26.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		9E3EEE916C73B7ACD6A487E7 /* OpenGymWidgets.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = OpenGymWidgets.swift; sourceTree = "<group>"; };
+		A212F3C7D195F767F9B94FA1 /* fr.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = fr.lproj; sourceTree = "<group>"; };
+		A22AEC4F228AA804470F0973 /* pl.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = pl.lproj; sourceTree = "<group>"; };
+		A2CC9F948752AADF3F756366 /* uk.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = uk.lproj; sourceTree = "<group>"; };
+		A41C522CF65B8347CAC17374 /* fa.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = fa.lproj; sourceTree = "<group>"; };
+		A8DA102A9D96AFEE046001BA /* hu.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = hu.lproj; sourceTree = "<group>"; };
+		A9A72A46970C4314497D7C23 /* id.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = id.lproj; sourceTree = "<group>"; };
+		AA0000000000000000000001 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		AA0100000000000000000001 /* PrintPlugin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrintPlugin.swift; sourceTree = "<group>"; };
+		AA01000000000000000005A1 /* SaveImagePlugin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SaveImagePlugin.swift; sourceTree = "<group>"; };
 		AA0200000000000000000001 /* MainViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainViewController.swift; sourceTree = "<group>"; };
 		AA0200000000000000000003 /* RestAlertPlugin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RestAlertPlugin.swift; sourceTree = "<group>"; };
 		AA0200000000000000000005 /* RestTone.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RestTone.swift; sourceTree = "<group>"; };
 		AA0200000000000000000007 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		AA0300000000000000000001 /* DeviceAuthPlugin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceAuthPlugin.swift; sourceTree = "<group>"; };
-		AA4600000000000000000001 /* OidcBrowserPlugin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OidcBrowserPlugin.swift; sourceTree = "<group>"; };
+		AA0300000000000000000003 /* NudgeCheckPlugin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NudgeCheckPlugin.swift; sourceTree = "<group>"; };
 		AA0400000000000000000001 /* AnimationPacksPlugin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnimationPacksPlugin.swift; sourceTree = "<group>"; };
 		AA0400000000000000000003 /* App.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = App.entitlements; sourceTree = "<group>"; };
-		AA0300000000000000000003 /* NudgeCheckPlugin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NudgeCheckPlugin.swift; sourceTree = "<group>"; };
 		AA0500000000000000000001 /* AppleHealthPlugin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppleHealthPlugin.swift; sourceTree = "<group>"; };
 		AA0500000000000000000003 /* WidgetBridgePlugin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetBridgePlugin.swift; sourceTree = "<group>"; };
 		AA0500000000000000000005 /* LiveActivityPlugin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveActivityPlugin.swift; sourceTree = "<group>"; };
 		AA0500000000000000000007 /* WorkoutActivity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutActivity.swift; sourceTree = "<group>"; };
 		AA0500000000000000000009 /* WidgetViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetViews.swift; sourceTree = "<group>"; };
 		AA0500000000000000000011 /* WidgetPreview.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetPreview.swift; sourceTree = "<group>"; };
-		AA0700000000000000000001 /* WatchBridgePlugin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchBridgePlugin.swift; sourceTree = "<group>"; };
-		AA1460000000000000000001 /* GarminLink.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GarminLink.swift; sourceTree = "<group>"; };
 		AA0600000000000000000001 /* ClipCodec.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ClipCodec.swift; path = ../WatchCore/Sources/WatchCore/ClipCodec.swift; sourceTree = "<group>"; };
 		AA0600000000000000000003 /* HealthReadCore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = HealthReadCore.swift; path = ../WatchCore/Sources/WatchCore/HealthReadCore.swift; sourceTree = "<group>"; };
 		AA0600000000000000000005 /* HealthWriteCore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = HealthWriteCore.swift; path = ../WatchCore/Sources/WatchCore/HealthWriteCore.swift; sourceTree = "<group>"; };
+		AA0700000000000000000001 /* WatchBridgePlugin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchBridgePlugin.swift; sourceTree = "<group>"; };
 		AA0800000000000000000001 /* GymReminderPlugin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GymReminderPlugin.swift; sourceTree = "<group>"; };
-		AA1440000000000000000001 /* GymMapPickerPlugin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GymMapPickerPlugin.swift; sourceTree = "<group>"; };
 		AA0800000000000000000003 /* GymReminderRules.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = GymReminderRules.swift; path = ../GymReminderCore/Sources/GymReminderCore/GymReminderRules.swift; sourceTree = "<group>"; };
-		AA1461000000000000000001 /* CueAudioLedger.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = CueAudioLedger.swift; path = ../CueAudioCore/Sources/CueAudioCore/CueAudioLedger.swift; sourceTree = "<group>"; };
+		AA0818000000000000000001 /* PhoneWorkoutPlugin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneWorkoutPlugin.swift; sourceTree = "<group>"; };
+		AA0900000000000000000001 /* AppIconPlugin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppIconPlugin.swift; sourceTree = "<group>"; };
+		AA0A00000000000000000001 /* NfcTagsPlugin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NfcTagsPlugin.swift; sourceTree = "<group>"; };
+		AA1000000000000000000001 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		AA1000000000000000000010 /* it */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = it; path = it.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		AA1440000000000000000001 /* GymMapPickerPlugin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GymMapPickerPlugin.swift; sourceTree = "<group>"; };
 		AA1450000000000000000001 /* VoiceIntents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceIntents.swift; sourceTree = "<group>"; };
 		AA1451000000000000000001 /* de */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = de; path = de.lproj/AppShortcuts.strings; sourceTree = "<group>"; };
 		AA1451000000000000000002 /* fr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fr; path = fr.lproj/AppShortcuts.strings; sourceTree = "<group>"; };
@@ -135,6 +376,45 @@
 		AA1451010000000000000017 /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/Localizable.strings"; sourceTree = "<group>"; };
 		AA1451010000000000000018 /* zh-Hant */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hant"; path = "zh-Hant.lproj/Localizable.strings"; sourceTree = "<group>"; };
 		AA1451010000000000000019 /* sv */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = sv; path = sv.lproj/Localizable.strings; sourceTree = "<group>"; };
+		AA1460000000000000000001 /* GarminLink.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GarminLink.swift; sourceTree = "<group>"; };
+		AA1461000000000000000001 /* CueAudioLedger.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = CueAudioLedger.swift; path = ../CueAudioCore/Sources/CueAudioCore/CueAudioLedger.swift; sourceTree = "<group>"; };
+		AA4600000000000000000001 /* OidcBrowserPlugin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OidcBrowserPlugin.swift; sourceTree = "<group>"; };
+		AF277DCFFFF123FFC6DF26C7 /* Pods_App.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_App.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		AF51FD2D460BCFE21FA515B2 /* Pods-App.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-App.release.xcconfig"; path = "Pods/Target Support Files/Pods-App/Pods-App.release.xcconfig"; sourceTree = "<group>"; };
+		B03900BB6FEFDAFEBAA39250 /* hi.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = hi.lproj; sourceTree = "<group>"; };
+		B653F63A0008608038C69353 /* en.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = en.lproj; sourceTree = "<group>"; };
+		B849C81B5BAA7F6F781DA1A0 /* hi.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = hi.lproj; sourceTree = "<group>"; };
+		C014B21ACE430F3F842CB387 /* Outbox.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Outbox.swift; sourceTree = "<group>"; };
+		C1DB2F8194CF1608E5444A24 /* bn.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = bn.lproj; sourceTree = "<group>"; };
+		C450B5B948295FE6085B4DEA /* SetNav.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SetNav.swift; sourceTree = "<group>"; };
+		C73424E71AE2D82B04B2DF88 /* hu.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = hu.lproj; sourceTree = "<group>"; };
+		C8378ABA8F65CE0D851715C3 /* pt-PT.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = "pt-PT.lproj"; sourceTree = "<group>"; };
+		C887EC795EBD3779008A39BE /* HealthReadCore.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = HealthReadCore.swift; sourceTree = "<group>"; };
+		C9A707C27792D9603D8E8BB2 /* zh-Hant.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = "zh-Hant.lproj"; sourceTree = "<group>"; };
+		C9EBC719356D05C7DD586426 /* SessionView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SessionView.swift; sourceTree = "<group>"; };
+		CC42F9E33BB71CE6ADAA1B76 /* it.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = it.lproj; sourceTree = "<group>"; };
+		CF7D68D0A77BCA6F52CC40DC /* ar.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = ar.lproj; sourceTree = "<group>"; };
+		D3C47C131B2EAFF81732F67F /* HomeView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		D422355C4DA7A9C68F454276 /* SideScreens.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SideScreens.swift; sourceTree = "<group>"; };
+		DCBA21FDEFE56865F36EBEBD /* OpenGymWatchWidgets.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = OpenGymWatchWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		DD37CDD83CB16D055C426002 /* Metrics.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Metrics.swift; sourceTree = "<group>"; };
+		DF370F0934E50F31D7E62CD6 /* vi.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = vi.lproj; sourceTree = "<group>"; };
+		DFA34709E309E4145F82EDCB /* bn.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = bn.lproj; sourceTree = "<group>"; };
+		DFE01FA5324812EAFDB8ECF3 /* Plan.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Plan.swift; sourceTree = "<group>"; };
+		E0472CC20B8364635CE16F80 /* zh-Hans.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = "zh-Hans.lproj"; sourceTree = "<group>"; };
+		E0F4C2155C20A0F7EFDB75B4 /* fr.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = fr.lproj; sourceTree = "<group>"; };
+		E1C6023702534C46745D816C /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = Platforms/WatchOS.platform/Developer/SDKs/WatchOS26.0.sdk/System/Library/Frameworks/WidgetKit.framework; sourceTree = DEVELOPER_DIR; };
+		E320F57197A4FE3F4114D9E9 /* pt-BR.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = "pt-BR.lproj"; sourceTree = "<group>"; };
+		E56BD48AFD7EE17A81D4F8EF /* ar.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = ar.lproj; sourceTree = "<group>"; };
+		E70C0648467148D2A6A81CF5 /* vi.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = vi.lproj; sourceTree = "<group>"; };
+		EA65F1A6D6C326953817CE3B /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		EB80D8FE7C966B18D65A055B /* fa.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = fa.lproj; sourceTree = "<group>"; };
+		EE7DE8880175DDB2F8A6C84D /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = Platforms/WatchOS.platform/Developer/SDKs/WatchOS26.0.sdk/System/Library/Frameworks/SwiftUI.framework; sourceTree = DEVELOPER_DIR; };
+		F1A7A27AA060CC3412F9D893 /* OpenGymWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = OpenGymWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F967DC21227F5513C3122870 /* zh-Hant.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = "zh-Hant.lproj"; sourceTree = "<group>"; };
+		FC68EB0AF532CFC21C3344DD /* Pods-App.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-App.debug.xcconfig"; path = "Pods/Target Support Files/Pods-App/Pods-App.debug.xcconfig"; sourceTree = "<group>"; };
+		FE6C7F864A08DF8E363C8961 /* Overview.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Overview.swift; sourceTree = "<group>"; };
+		FEB1E5037C12B4113575DC92 /* tr.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = tr.lproj; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -146,24 +426,128 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		ADCA0CFA0D58B227E8F15B39 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6E7EC4AEE98129944F977747 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EC5249E06EB7DC5A2115626A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				82BAB035DEE297336140EDBC /* Foundation.framework in Frameworks */,
+				7D7D5BB98B4264897494162E /* WidgetKit.framework in Frameworks */,
+				C8B7C5F428921A7B7E792969 /* SwiftUI.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EC7CB7F5D11B970723244470 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				86DEDEE7240C1C7DB59DCAF3 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		AA3000000000000000000001 /* InfoPlist.strings */ = {
-			isa = PBXVariantGroup;
-			children = (
-				AA1000000000000000000001 /* en */,
-				AA1000000000000000000010 /* it */,
-			);
-			name = InfoPlist.strings;
-			sourceTree = "<group>";
-		};
 		27E2DDA53C4D2A4D1A88CE4A /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
 				AF277DCFFFF123FFC6DF26C7 /* Pods_App.framework */,
+				B4920A2B33B00772BFC97375 /* watchOS */,
+				E5BF831D810BB366925FC71A /* iOS */,
 			);
 			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		36A140614190091CFD7E29A7 /* WatchWidgets */ = {
+			isa = PBXGroup;
+			children = (
+				44731F081AC7955A770CDFC8 /* OpenGymWidgets.swift */,
+				791B9E3ADFE06D75F0590C93 /* Info.plist */,
+				CF7D68D0A77BCA6F52CC40DC /* ar.lproj */,
+				DFA34709E309E4145F82EDCB /* bn.lproj */,
+				07866FC1DD1D7305D79AC3D5 /* cs.lproj */,
+				57344C41529CBDC16FDD4DBC /* da.lproj */,
+				3F330459710A4B19F46EE002 /* de.lproj */,
+				B653F63A0008608038C69353 /* en.lproj */,
+				012A94BC375085A9B9DB7B18 /* es.lproj */,
+				EB80D8FE7C966B18D65A055B /* fa.lproj */,
+				A212F3C7D195F767F9B94FA1 /* fr.lproj */,
+				B849C81B5BAA7F6F781DA1A0 /* hi.lproj */,
+				61B0F8BA18F7ABA1800410EE /* hu.lproj */,
+				2B0FE6B331BAC56DA27A2934 /* id.lproj */,
+				54AC2EB512C2F520A9AF68EE /* it.lproj */,
+				2BBC2940FB7682A2A26F226A /* ko.lproj */,
+				8D6E249EEB7EC843722B40FA /* lt.lproj */,
+				A22AEC4F228AA804470F0973 /* pl.lproj */,
+				63894357D98CEDB3AAB9E696 /* pt-BR.lproj */,
+				C8378ABA8F65CE0D851715C3 /* pt-PT.lproj */,
+				95B3EA6C1807C961E9A10BDD /* ru.lproj */,
+				879437F0B79465DBA95D7796 /* sv.lproj */,
+				72B84186815B03E5BEA933DE /* th.lproj */,
+				2FCD968BC4E5B8C4552D10E8 /* tr.lproj */,
+				492AB0E69CE06637A6E609BC /* uk.lproj */,
+				E70C0648467148D2A6A81CF5 /* vi.lproj */,
+				E0472CC20B8364635CE16F80 /* zh-Hans.lproj */,
+				F967DC21227F5513C3122870 /* zh-Hant.lproj */,
+				1FB924A44246DCF4217BC1A0 /* OpenGymWatchWidgets.entitlements */,
+			);
+			name = WatchWidgets;
+			path = WatchWidgets;
+			sourceTree = "<group>";
+		};
+		4407989080CAC04CFF59B9AB /* Watch */ = {
+			isa = PBXGroup;
+			children = (
+				D3C47C131B2EAFF81732F67F /* HomeView.swift */,
+				93E40D696460023A235C75C6 /* Motion.swift */,
+				145B8309FA56C8F1303797E1 /* OpenGymWatchApp.swift */,
+				980D0256C9CF4CF5187B6926 /* RestHold.swift */,
+				5D1B1879489B15BCCB309019 /* SessionStore.swift */,
+				C9EBC719356D05C7DD586426 /* SessionView.swift */,
+				9315E68476C5AFC73BA54321 /* SetPage.swift */,
+				D422355C4DA7A9C68F454276 /* SideScreens.swift */,
+				116271C4E00D68527190CCA6 /* Theme.swift */,
+				788E090B372E2C2B972001C2 /* WidgetState.swift */,
+				61F71729B9221B19F3F284A2 /* WorkoutManager.swift */,
+				15B9180E512FC6E778101AB4 /* Info.plist */,
+				EA65F1A6D6C326953817CE3B /* Assets.xcassets */,
+				E56BD48AFD7EE17A81D4F8EF /* ar.lproj */,
+				631D7306EEE8C63869E525C6 /* bn.lproj */,
+				4158470E4689563CB31C4884 /* cs.lproj */,
+				70717B09BBC5E929082A9C02 /* da.lproj */,
+				65D1CB870A441E840A8CE58E /* de.lproj */,
+				45CF661A752BD6CA96B40D49 /* en.lproj */,
+				26363E3C0C975BE054C81562 /* es.lproj */,
+				A41C522CF65B8347CAC17374 /* fa.lproj */,
+				68C20CDD0F33D47C000D83FC /* fr.lproj */,
+				58EB8A3E7946E2BE46EC6BFC /* hi.lproj */,
+				A8DA102A9D96AFEE046001BA /* hu.lproj */,
+				A9A72A46970C4314497D7C23 /* id.lproj */,
+				9801E3F11B11824CF54651CE /* it.lproj */,
+				6DEEE5794141232EA3E83B58 /* ko.lproj */,
+				5812596CE83181A73D68EEB9 /* lt.lproj */,
+				648E74D49CE7E8E3D35857D4 /* pl.lproj */,
+				2DFDB19F020A2E8E493122FB /* pt-BR.lproj */,
+				45570ECD9F6A909129E3FC2F /* pt-PT.lproj */,
+				45777D084CDDD91B989740A9 /* ru.lproj */,
+				9734578F3CBC0CD840F6B588 /* sv.lproj */,
+				8DBD697F859F21A481BDF8EF /* th.lproj */,
+				FEB1E5037C12B4113575DC92 /* tr.lproj */,
+				480EC2C9FA01685B80F06038 /* uk.lproj */,
+				DF370F0934E50F31D7E62CD6 /* vi.lproj */,
+				821F8BEC396CF3D53BD5AE30 /* zh-Hans.lproj */,
+				C9A707C27792D9603D8E8BB2 /* zh-Hant.lproj */,
+				188D67E1AC9A6AB9EA35D825 /* OpenGymWatch.entitlements */,
+			);
+			name = Watch;
+			path = Watch;
 			sourceTree = "<group>";
 		};
 		504EC2FB1FED79650016851F = {
@@ -173,6 +557,10 @@
 				504EC3051FED79650016851F /* Products */,
 				7F8756D8B27F46E3366F6CEA /* Pods */,
 				27E2DDA53C4D2A4D1A88CE4A /* Frameworks */,
+				4407989080CAC04CFF59B9AB /* Watch */,
+				78ABB52FB507CAB0E0450607 /* WatchCore */,
+				36A140614190091CFD7E29A7 /* WatchWidgets */,
+				A2A88816288D43CAFF00BF51 /* OpenGymWidgets */,
 			);
 			sourceTree = "<group>";
 		};
@@ -180,6 +568,9 @@
 			isa = PBXGroup;
 			children = (
 				504EC3041FED79650016851F /* App.app */,
+				F1A7A27AA060CC3412F9D893 /* OpenGymWatch.app */,
+				DCBA21FDEFE56865F36EBEBD /* OpenGymWatchWidgets.appex */,
+				781539D18BD96572FC17CB6F /* OpenGymWidgets.appex */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -233,6 +624,27 @@
 			path = App;
 			sourceTree = "<group>";
 		};
+		78ABB52FB507CAB0E0450607 /* WatchCore */ = {
+			isa = PBXGroup;
+			children = (
+				7AC8E4147B6AA1FAB24FAA90 /* ClipCodec.swift */,
+				C887EC795EBD3779008A39BE /* HealthReadCore.swift */,
+				94EDD062769394C046D0C39B /* HealthWriteCore.swift */,
+				DD37CDD83CB16D055C426002 /* Metrics.swift */,
+				29B471805D06BEAF20DD0274 /* Model.swift */,
+				C014B21ACE430F3F842CB387 /* Outbox.swift */,
+				FE6C7F864A08DF8E363C8961 /* Overview.swift */,
+				DFE01FA5324812EAFDB8ECF3 /* Plan.swift */,
+				117CC53CE7E5A283FC602FFC /* RestMath.swift */,
+				68A0AACCC9F64FED280D427C /* SensorPlan.swift */,
+				08610F4DB628ACC6B9FE444E /* SessionCore.swift */,
+				C450B5B948295FE6085B4DEA /* SetNav.swift */,
+				7D0584AB69A3DAC1646CE591 /* SnapshotOrder.swift */,
+			);
+			name = WatchCore;
+			path = WatchCore/Sources/WatchCore;
+			sourceTree = "<group>";
+		};
 		7F8756D8B27F46E3366F6CEA /* Pods */ = {
 			isa = PBXGroup;
 			children = (
@@ -242,9 +654,76 @@
 			name = Pods;
 			sourceTree = "<group>";
 		};
+		A2A88816288D43CAFF00BF51 /* OpenGymWidgets */ = {
+			isa = PBXGroup;
+			children = (
+				8262D2E5BC0359077A00B7A5 /* LiveActivityWidget.swift */,
+				9E3EEE916C73B7ACD6A487E7 /* OpenGymWidgets.swift */,
+				1318EF25A82086651DB86A2A /* Info.plist */,
+				16E50FB8D910DE55763176B1 /* OpenGymWidgets.entitlements */,
+				86CBA332CCF8FC5FEEBA69BA /* ar.lproj */,
+				C1DB2F8194CF1608E5444A24 /* bn.lproj */,
+				437CF4A2D57A75EF4F4CAAD8 /* de.lproj */,
+				3972706AC4880EC661E1F8EF /* es.lproj */,
+				E0F4C2155C20A0F7EFDB75B4 /* fr.lproj */,
+				B03900BB6FEFDAFEBAA39250 /* hi.lproj */,
+				C73424E71AE2D82B04B2DF88 /* hu.lproj */,
+				CC42F9E33BB71CE6ADAA1B76 /* it.lproj */,
+				2A45A25FCD454E1E0896BE8E /* ko.lproj */,
+				18806F86892CE1FF04687DA7 /* pl.lproj */,
+				E320F57197A4FE3F4114D9E9 /* pt-BR.lproj */,
+				7AA7DA756F8FE54167CD3529 /* pt-PT.lproj */,
+				095AC4022C9C1FDD1CAB6DF1 /* ru.lproj */,
+				00C13E8BDD6D28F3EE31FE39 /* th.lproj */,
+				58BD5ECC3441EF8C608605A7 /* tr.lproj */,
+				A2CC9F948752AADF3F756366 /* uk.lproj */,
+				14C315901AD269679A77240F /* zh-Hans.lproj */,
+				085071E21DF131160E052FB1 /* zh-Hant.lproj */,
+			);
+			name = OpenGymWidgets;
+			path = OpenGymWidgets;
+			sourceTree = "<group>";
+		};
+		B4920A2B33B00772BFC97375 /* watchOS */ = {
+			isa = PBXGroup;
+			children = (
+				9AB71EE043CD6BBE0231137F /* Foundation.framework */,
+				E1C6023702534C46745D816C /* WidgetKit.framework */,
+				EE7DE8880175DDB2F8A6C84D /* SwiftUI.framework */,
+			);
+			name = watchOS;
+			sourceTree = "<group>";
+		};
+		E5BF831D810BB366925FC71A /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				5717EF41BE939AC65EB93D30 /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		0E0E70DC065A4C2F7C24DCD4 /* OpenGymWatch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7AF42A748A2D02B60F6AB79A /* Build configuration list for PBXNativeTarget "OpenGymWatch" */;
+			buildPhases = (
+				6A4ADC0A7C559C123D430B05 /* Sources */,
+				EC7CB7F5D11B970723244470 /* Frameworks */,
+				DBF2E1B746D50BF0D42F1F3B /* Resources */,
+				843046723FC7F020572CF39B /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				1E36BE091949B3A14AC36E24 /* PBXTargetDependency */,
+			);
+			name = OpenGymWatch;
+			productName = OpenGymWatch;
+			productReference = F1A7A27AA060CC3412F9D893 /* OpenGymWatch.app */;
+			productType = "com.apple.product-type.application";
+		};
 		504EC3031FED79650016851F /* App */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = 504EC3161FED79650016851F /* Build configuration list for PBXNativeTarget "App" */;
@@ -254,15 +733,53 @@
 				504EC3011FED79650016851F /* Frameworks */,
 				504EC3021FED79650016851F /* Resources */,
 				9592DBEFFC6D2A0C8D5DEB22 /* [CP] Embed Pods Frameworks */,
+				C60C48A76C9AD879E97B79BC /* Embed Watch Content */,
+				7EF40D40932687F8F7FF27E1 /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				C0D47A3B4BA8D1DB22292260 /* PBXTargetDependency */,
+				1707E17CB7000C14AA149D47 /* PBXTargetDependency */,
 			);
 			name = App;
 			productName = App;
 			productReference = 504EC3041FED79650016851F /* App.app */;
 			productType = "com.apple.product-type.application";
+		};
+		7F963F4FC2FAD13352F76FB4 /* OpenGymWatchWidgets */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0AC15B9AA3118F27B4226CBF /* Build configuration list for PBXNativeTarget "OpenGymWatchWidgets" */;
+			buildPhases = (
+				3EBD868D724629BE7269333C /* Sources */,
+				EC5249E06EB7DC5A2115626A /* Frameworks */,
+				E527E8A02904BD6CE18BBBDD /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = OpenGymWatchWidgets;
+			productName = OpenGymWatchWidgets;
+			productReference = DCBA21FDEFE56865F36EBEBD /* OpenGymWatchWidgets.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		E6796038D5812A9F91286BF1 /* OpenGymWidgets */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D37EAB8261B5F79C93D00EDF /* Build configuration list for PBXNativeTarget "OpenGymWidgets" */;
+			buildPhases = (
+				2615661B3CF0F4056586A189 /* Sources */,
+				ADCA0CFA0D58B227E8F15B39 /* Frameworks */,
+				7FEE087FC86A745456318EDF /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = OpenGymWidgets;
+			productName = OpenGymWidgets;
+			productReference = 781539D18BD96572FC17CB6F /* OpenGymWidgets.appex */;
+			productType = "com.apple.product-type.app-extension";
 		};
 /* End PBXNativeTarget section */
 
@@ -309,13 +826,14 @@
 				sv,
 			);
 			mainGroup = 504EC2FB1FED79650016851F;
-			packageReferences = (
-			);
 			productRefGroup = 504EC3051FED79650016851F /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
 				504EC3031FED79650016851F /* App */,
+				0E0E70DC065A4C2F7C24DCD4 /* OpenGymWatch */,
+				7F963F4FC2FAD13352F76FB4 /* OpenGymWatchWidgets */,
+				E6796038D5812A9F91286BF1 /* OpenGymWidgets */,
 			);
 		};
 /* End PBXProject section */
@@ -336,6 +854,98 @@
 				AA0200000000000000000008 /* PrivacyInfo.xcprivacy in Resources */,
 				AA1450000000000000000004 /* AppShortcuts.strings in Resources */,
 				AA1450000000000000000006 /* Localizable.strings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7FEE087FC86A745456318EDF /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7BC45DACDA8C3C750B833AA4 /* ar.lproj in Resources */,
+				C63968718296139F8BCC2C87 /* bn.lproj in Resources */,
+				1262357CFB5781B85CB63745 /* de.lproj in Resources */,
+				3694FECC8FE540FA8A6C9A7E /* es.lproj in Resources */,
+				0C6CEA04A1638522B4E3BFF0 /* fr.lproj in Resources */,
+				35B2D74DA4F1CC6BAD4649B2 /* hi.lproj in Resources */,
+				698ECA52868D3EEADDAD521B /* hu.lproj in Resources */,
+				B207D9AF9609F03CFA42C76A /* it.lproj in Resources */,
+				DB290CAB48B5DCE02F2280DA /* ko.lproj in Resources */,
+				47773033EC0D1CDD6D93E1B5 /* pl.lproj in Resources */,
+				DA3BE47351FEFCCEA9C0122C /* pt-BR.lproj in Resources */,
+				5ED967B5774784967532F241 /* pt-PT.lproj in Resources */,
+				96C90AC62990E098852CF9A4 /* ru.lproj in Resources */,
+				482024F39C6808360F05D95A /* th.lproj in Resources */,
+				C0A3702F51A4A73E756C1E71 /* tr.lproj in Resources */,
+				ECBC5EF7DE4FE233052445EC /* uk.lproj in Resources */,
+				68790E65FF4355353F3658CE /* zh-Hans.lproj in Resources */,
+				ED77B56F0CE1D1AE73C8795E /* zh-Hant.lproj in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DBF2E1B746D50BF0D42F1F3B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A13E04A2E96B2989B15DA2A6 /* Assets.xcassets in Resources */,
+				D8CC36A458CB48C513F6C230 /* ar.lproj in Resources */,
+				C752B9DB10F59E65FA00ED00 /* bn.lproj in Resources */,
+				59D02DF2195EBA3634A75BE4 /* cs.lproj in Resources */,
+				7E1F85A4068C09E697444A88 /* da.lproj in Resources */,
+				3210881448EF18889D4D04B9 /* de.lproj in Resources */,
+				E371A6094583CCAEA2ECA82B /* en.lproj in Resources */,
+				4791199B7A37C4A0F7381A8B /* es.lproj in Resources */,
+				7A97BD88AB16E5C293CD5562 /* fa.lproj in Resources */,
+				A164350A458488DED1850DA9 /* fr.lproj in Resources */,
+				FEE7607F01884C0F0186D547 /* hi.lproj in Resources */,
+				1A1338979280E6CFA747DF2B /* hu.lproj in Resources */,
+				5B5039029C783DD3E1049A59 /* id.lproj in Resources */,
+				7A4F08092869BEB6816A942C /* it.lproj in Resources */,
+				F23382B4A2E655849F5D4B7F /* ko.lproj in Resources */,
+				D722E976616B779BCEA2A516 /* lt.lproj in Resources */,
+				E91ABBB157FBA71E31618AD1 /* pl.lproj in Resources */,
+				A29F80291861758318C7A4E3 /* pt-BR.lproj in Resources */,
+				3E17729B4F19901A3FDF09D8 /* pt-PT.lproj in Resources */,
+				6FE437C44D20A4B6E1FD2EA4 /* ru.lproj in Resources */,
+				C5AA86DA0A9A2791C5C0330A /* sv.lproj in Resources */,
+				39F5034E4A6236BA0FF09763 /* th.lproj in Resources */,
+				460A8D9571CEC4CBDA69619D /* tr.lproj in Resources */,
+				D3601B26E7FB1A2189C03C99 /* uk.lproj in Resources */,
+				DE6B436236473D43138A4869 /* vi.lproj in Resources */,
+				FD421FCC779F935092BF1363 /* zh-Hans.lproj in Resources */,
+				3D987595B5A92A787A0B5A05 /* zh-Hant.lproj in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E527E8A02904BD6CE18BBBDD /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				ABE0181A144B1A035D2C3677 /* ar.lproj in Resources */,
+				1F320402C738CD98EEBF5C58 /* bn.lproj in Resources */,
+				53CB30F073B49326EC9902FF /* cs.lproj in Resources */,
+				6F19968D6E8E52D62CB899E2 /* da.lproj in Resources */,
+				E307A61377EB966060029066 /* de.lproj in Resources */,
+				0C644D0C9DEA0B819486C63B /* en.lproj in Resources */,
+				548D2718ABAFF90B1240735A /* es.lproj in Resources */,
+				A4ED5D5563C0F6EB7E7EB92D /* fa.lproj in Resources */,
+				FA7CFBA25019CEB21148835A /* fr.lproj in Resources */,
+				4B6BB2576A4048635C7E3304 /* hi.lproj in Resources */,
+				8E22338EF5512F7317BF2B36 /* hu.lproj in Resources */,
+				8D47E88DDBB8C7CF41932CF5 /* id.lproj in Resources */,
+				D25D0AE7638D553E3B4D7F13 /* it.lproj in Resources */,
+				24DDD10FB5CC87EA46CF43CC /* ko.lproj in Resources */,
+				D67BADB67548EE7ADCBF913E /* lt.lproj in Resources */,
+				2427ADAE596CBA8486405508 /* pl.lproj in Resources */,
+				F2C62CC8C7D21BFD180543E3 /* pt-BR.lproj in Resources */,
+				3C871BE4B299C7DA076BF67F /* pt-PT.lproj in Resources */,
+				5CC2DC0DDE9651EBC57377DF /* ru.lproj in Resources */,
+				51AAAB626C6FE962544044B4 /* sv.lproj in Resources */,
+				DB50EAAD478E46A900CB4F65 /* th.lproj in Resources */,
+				A667EB48DCE6DBF3A5C689A8 /* tr.lproj in Resources */,
+				550C166019B9E5218E1E5790 /* uk.lproj in Resources */,
+				1A05967B33C586739C61A176 /* vi.lproj in Resources */,
+				5ADD52BE219579995C952EC6 /* zh-Hans.lproj in Resources */,
+				DC74F5F382DBC001304E002C /* zh-Hant.lproj in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -378,6 +988,26 @@
 /* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		2615661B3CF0F4056586A189 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B8796578E66BFF9BC6B599D5 /* LiveActivityWidget.swift in Sources */,
+				3A846EACA62DA1162B726EF1 /* OpenGymWidgets.swift in Sources */,
+				B1F30FF7CCFDF2EF53161AC3 /* WorkoutActivity.swift in Sources */,
+				AA3C5C9F5648118262D593B3 /* WidgetViews.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3EBD868D724629BE7269333C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				256BE35FD2A165EEED4ABFF4 /* OpenGymWidgets.swift in Sources */,
+				967423D566FBB390BDCA5329 /* WidgetState.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		504EC3001FED79650016851F /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -415,7 +1045,59 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		6A4ADC0A7C559C123D430B05 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C066420CF13CD2C36DDFB0A2 /* HomeView.swift in Sources */,
+				23596DA14B65042A96F1609F /* Motion.swift in Sources */,
+				FCEBA1D525B7E72428A84B4F /* OpenGymWatchApp.swift in Sources */,
+				8EF406F4E6D6F70234FDE0F5 /* RestHold.swift in Sources */,
+				8B12F05AC1F0B41D696FA07C /* SessionStore.swift in Sources */,
+				D79BEF6E3373193EF9A607C4 /* SessionView.swift in Sources */,
+				BDE0F1A64B39240FF1F02BEC /* SetPage.swift in Sources */,
+				22E4B6279978EF0931A87DD8 /* SideScreens.swift in Sources */,
+				678B64D502EF71DE2A1F5710 /* Theme.swift in Sources */,
+				4F5CD5695012EB7A51254C3D /* WidgetState.swift in Sources */,
+				1B87DBBD9859E2D9545D6604 /* WorkoutManager.swift in Sources */,
+				74356EECABFA58E33EB8528E /* ClipCodec.swift in Sources */,
+				B264102B47BA4EE2E642B6FE /* HealthReadCore.swift in Sources */,
+				DD8B0C4CAF63C537A3D9212D /* HealthWriteCore.swift in Sources */,
+				E1F522F72EA4E6F2D5CBC91F /* Metrics.swift in Sources */,
+				F50025F890F7FE70E12F0934 /* Model.swift in Sources */,
+				84B6686D48430CFBA4BFEEF6 /* Outbox.swift in Sources */,
+				F92D2B2F55006D5A6DA441CA /* Overview.swift in Sources */,
+				F55104B31C147A9B75C3D76B /* Plan.swift in Sources */,
+				D79221692C370E01D7A7421A /* RestMath.swift in Sources */,
+				2F128157F127E7345468990C /* SensorPlan.swift in Sources */,
+				CE5D55B1EEA25A8E834A6A39 /* SessionCore.swift in Sources */,
+				6067A2F2F913B0E7E816634B /* SetNav.swift in Sources */,
+				206F48BD5FE23150582AE2DA /* SnapshotOrder.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		1707E17CB7000C14AA149D47 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = OpenGymWidgets;
+			target = E6796038D5812A9F91286BF1 /* OpenGymWidgets */;
+			targetProxy = 86CADB549FF9135BA8C67514 /* PBXContainerItemProxy */;
+		};
+		1E36BE091949B3A14AC36E24 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = OpenGymWatchWidgets;
+			target = 7F963F4FC2FAD13352F76FB4 /* OpenGymWatchWidgets */;
+			targetProxy = 08086DF9C2D428B1F454E39B /* PBXContainerItemProxy */;
+		};
+		C0D47A3B4BA8D1DB22292260 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = OpenGymWatch;
+			target = 0E0E70DC065A4C2F7C24DCD4 /* OpenGymWatch */;
+			targetProxy = 9A99DC34438E9B425861DF38 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin PBXVariantGroup section */
 		504EC30B1FED79650016851F /* Main.storyboard */ = {
@@ -486,9 +1168,91 @@
 			name = Localizable.strings;
 			sourceTree = "<group>";
 		};
+		AA3000000000000000000001 /* InfoPlist.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				AA1000000000000000000001 /* en */,
+				AA1000000000000000000010 /* it */,
+			);
+			name = InfoPlist.strings;
+			sourceTree = "<group>";
+		};
 /* End PBXVariantGroup section */
 
 /* Begin XCBuildConfiguration section */
+		231A66172AF6B5BB800F0B9A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Watch/OpenGymWatch.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 72;
+				DEVELOPMENT_TEAM = T6H5UUVAS3;
+				ENABLE_PREVIEWS = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Watch/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.4.5;
+				PRODUCT_BUNDLE_IDENTIFIER = com.untypedlabs.opengym.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		2A72FEECDB3F1F7F73ADF4B8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = OpenGymWidgets/OpenGymWidgets.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 72;
+				DEVELOPMENT_TEAM = T6H5UUVAS3;
+				ENABLE_PREVIEWS = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = OpenGymWidgets/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				MARKETING_VERSION = 1.4.5;
+				PRODUCT_BUNDLE_IDENTIFIER = com.untypedlabs.opengym.widgets;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		32F26D2D5E39D575C6007E40 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = OpenGymWidgets/OpenGymWidgets.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 72;
+				DEVELOPMENT_TEAM = T6H5UUVAS3;
+				ENABLE_PREVIEWS = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = OpenGymWidgets/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				MARKETING_VERSION = 1.4.5;
+				PRODUCT_BUNDLE_IDENTIFIER = com.untypedlabs.opengym.widgets;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
 		504EC3141FED79650016851F /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -605,6 +1369,7 @@
 				CODE_SIGN_ENTITLEMENTS = App/App.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 72;
+				DEVELOPMENT_TEAM = T6H5UUVAS3;
 				INFOPLIST_FILE = App/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
@@ -617,7 +1382,7 @@
 					AppIntents,
 				);
 				OTHER_SWIFT_FLAGS = "$(inherited) \"-D\" \"COCOAPODS\" \"-DDEBUG\"";
-				PRODUCT_BUNDLE_IDENTIFIER = ch.opengym.app;
+				PRODUCT_BUNDLE_IDENTIFIER = com.untypedlabs.opengym;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
 				SWIFT_VERSION = 5.0;
@@ -634,6 +1399,7 @@
 				CODE_SIGN_ENTITLEMENTS = App/App.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 72;
+				DEVELOPMENT_TEAM = T6H5UUVAS3;
 				INFOPLIST_FILE = App/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
@@ -645,7 +1411,7 @@
 					"-weak_framework",
 					AppIntents,
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = ch.opengym.app;
+				PRODUCT_BUNDLE_IDENTIFIER = com.untypedlabs.opengym;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "";
 				SWIFT_VERSION = 5.0;
@@ -653,9 +1419,88 @@
 			};
 			name = Release;
 		};
+		886C1805B72A093F27B1F63C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = WatchWidgets/OpenGymWatchWidgets.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 72;
+				DEVELOPMENT_TEAM = T6H5UUVAS3;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = WatchWidgets/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				MARKETING_VERSION = 1.4.5;
+				PRODUCT_BUNDLE_IDENTIFIER = com.untypedlabs.opengym.watchkitapp.widgets;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+		D7450E7A9D8C10B81A471698 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Watch/OpenGymWatch.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 72;
+				DEVELOPMENT_TEAM = T6H5UUVAS3;
+				ENABLE_PREVIEWS = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Watch/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.4.5;
+				PRODUCT_BUNDLE_IDENTIFIER = com.untypedlabs.opengym.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+		DC3EBC7BC33BDBDB7A371A30 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = WatchWidgets/OpenGymWatchWidgets.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 72;
+				DEVELOPMENT_TEAM = T6H5UUVAS3;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = WatchWidgets/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				MARKETING_VERSION = 1.4.5;
+				PRODUCT_BUNDLE_IDENTIFIER = com.untypedlabs.opengym.watchkitapp.widgets;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		0AC15B9AA3118F27B4226CBF /* Build configuration list for PBXNativeTarget "OpenGymWatchWidgets" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				886C1805B72A093F27B1F63C /* Release */,
+				DC3EBC7BC33BDBDB7A371A30 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		504EC2FF1FED79650016851F /* Build configuration list for PBXProject "App" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
@@ -670,6 +1515,24 @@
 			buildConfigurations = (
 				504EC3171FED79650016851F /* Debug */,
 				504EC3181FED79650016851F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7AF42A748A2D02B60F6AB79A /* Build configuration list for PBXNativeTarget "OpenGymWatch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D7450E7A9D8C10B81A471698 /* Release */,
+				231A66172AF6B5BB800F0B9A /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D37EAB8261B5F79C93D00EDF /* Build configuration list for PBXNativeTarget "OpenGymWidgets" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				32F26D2D5E39D575C6007E40 /* Release */,
+				2A72FEECDB3F1F7F73ADF4B8 /* Debug */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
